@@ -366,7 +366,7 @@ ${blocDevis("accueil")}
 for (const p of produits) {
   const url = `/${p.slug}/`;
   const items = [{ url: "/", t: "Accueil" }, { url, t: p.nav }];
-  const RUB = { fenetres: "Fenêtres", "baies-vitrees": "Baies vitrées", volets: "Volets", "volet-roulant-lyon": "Volets", "volet-battant-lyon": "Volets", "brise-soleil-orientables": "Volets", "portes-d-entree": "Portes d'entrée", "porte-blindee-lyon": "Portes d'entrée", "portes-de-garage": "Portes de garage", "portail-aluminium-lyon": "Portails et clôtures", "cloture-aluminium-lyon": "Portails et clôtures", moustiquaires: "Moustiquaires" };
+  const RUB = { fenetres: "Fenêtres", "baies-vitrees": "Baies vitrées", volets: "Volets", "volet-roulant-lyon": "Volets", "volet-battant-lyon": "Volets", "brise-soleil-orientables": "Volets", "portes-d-entree": "Portes d'entrée", "porte-blindee-lyon": "Portes d'entrée", "portes-de-garage": "Portes de garage", "portail-aluminium-lyon": "Portails et clôtures", "cloture-aluminium-lyon": "Portails et clôtures", moustiquaires: "Moustiquaires", "portes-interieures": "Portes intérieures" };
   const lies0 = articles.filter((a) => a.md.includes(`](/${p.slug}/)`));
   const memeRub = articles.filter((a) => a.rubrique === RUB[p.slug] && !lies0.includes(a));
   const lies = [...lies0, ...memeRub, ...articles.filter((a) => !lies0.includes(a) && !memeRub.includes(a))].slice(0, 3);

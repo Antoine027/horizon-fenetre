@@ -12,7 +12,7 @@ Site statique de Horizon Fenêtre (marque d'ESCOM HABITAT, Rillieux-la-Pape). G�
 
 ## Blog
 - Articles : `content/blog/<slug>.md`, avec un en-tête :
-  `title` (≤ 60 caractères), `h1`, `description` (≤ 160), `photo` (clé de `src/photos.mjs`), `rubrique` (Fenêtres, Volets, Baies vitrées, Portes d'entrée, Portes de garage, Portails et clôtures, Moustiquaires, Aides et réglementation), `date` (AAAA-MM-JJ), `motcle`, `resume`, `sources` (`libellé|url ; libellé|url`).
+  `title` (≤ 60 caractères), `h1`, `description` (≤ 160), `photo` (clé de `src/photos.mjs`), `rubrique` (Fenêtres, Volets, Baies vitrées, Portes d'entrée, Portes de garage, Portails et clôtures, Portes intérieures, Moustiquaires, Aides et réglementation), `date` (AAAA-MM-JJ), `motcle`, `resume`, `sources` (`libellé|url ; libellé|url`).
 - Corps en markdown simple : `##` pour les intertitres, listes, tableaux, `> Bon à savoir : …`, liens `[texte](url)`.
 - Le maillage interne automatique est dans `CIBLES` (build.mjs). Les liens manuels vers les pages produits restent utiles.
 - Plan de publication : `docs/plan-editorial.md`.

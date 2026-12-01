@@ -1,7 +1,7 @@
 ---
-title: Double ou triple vitrage : lequel choisir à Lyon ?
+title: Double ou triple vitrage : avantages et inconvénients
 h1: Double ou triple vitrage : lequel choisir pour une maison à Lyon
-description: Isolation, apports solaires, poids, épaisseur, confort d'été : ce qui sépare vraiment le double et le triple vitrage, et dans quels cas le triple se justifie.
+description: Triple vitrage : mieux isolant, mais plus lourd, plus épais et moins de soleil. Comparatif avec le double vitrage et cas où le triple se justifie.
 photo: fenBlanche
 rubrique: Fenêtres
 date: 2026-10-15
@@ -11,7 +11,7 @@ sources: ADEME – Tout savoir sur l'isolation|https://agirpourlatransition.adem
 ---
 C'est l'une des premières questions posées quand on parle de changer ses fenêtres : « Est-ce que je prends du triple vitrage ? ». L'idée paraît logique : trois verres, c'est forcément mieux que deux. En réalité, la réponse dépend de l'orientation de la façade, de la taille des ouvertures et de ce que vous attendez de vos fenêtres, en hiver comme en été.
 
-## Ce qui les distingue
+## Double ou triple vitrage : ce qui les distingue
 
 Un **double vitrage** moderne, c'est deux verres séparés par une lame de gaz (argon le plus souvent), avec une couche très fine, à base d'argent, qui renvoie la chaleur vers l'intérieur. On parle de double vitrage à isolation renforcée. D'après l'ADEME, c'est aujourd'hui le standard, et il isole deux à trois fois mieux qu'un double vitrage ancien à lame d'air.
 
@@ -38,7 +38,7 @@ Sur une **façade nord**, la question ne se pose pas de la même façon : il n'y
 
 Ces performances se lisent sur le devis : le coefficient **Uw** pour l'isolation de la fenêtre complète (cadre compris) et le facteur solaire **Sw** pour les apports de chaleur. Demandez les deux, pour chaque fenêtre.
 
-## Le poids et l'épaisseur, deux limites concrètes
+## Poids et épaisseur d'un triple vitrage : deux limites concrètes
 
 Un verre de 4 mm pèse environ 10 kg par mètre carré. Un double vitrage courant en compte deux, un triple vitrage trois : le vitrage pèse donc environ moitié plus lourd. Cela a des conséquences très concrètes :
 
@@ -46,9 +46,11 @@ Un verre de 4 mm pèse environ 10 kg par mètre carré. Un double vitrage couran
 - **les vantaux de baie coulissante** deviennent lourds à manœuvrer s'ils sont grands ;
 - **le cadre** doit être assez profond pour accueillir un vitrage plus épais. L'ADEME rappelle que le triple vitrage ne peut pas être monté sur tous les cadres de fenêtre.
 
+Côté épaisseur, la composition d'un vitrage s'écrit en millimètres, verre par verre et lame par lame. Un double vitrage noté 4/16/4 fait 4 + 16 + 4 = 24 mm. Un triple vitrage noté 4/12/4/12/4 fait 36 mm, et davantage avec des lames plus larges. Cette épaisseur s'additionne dans la feuillure du cadre : c'est elle qui décide si un modèle de fenêtre peut recevoir un triple vitrage ou non. La composition figure sur le devis, demandez-la.
+
 C'est un point à vérifier avant de choisir le modèle, pas après. Certaines gammes, notamment à profils fins, ne proposent pas toujours le triple vitrage sur toutes les dimensions.
 
-## Le vitrage ne fait pas tout
+## Le triple vitrage fait-il faire plus d'économies d'énergie ?
 
 Une fenêtre se compose d'un vitrage, d'un cadre et d'une pose. Un triple vitrage monté sur une fenêtre qui laisse passer l'air autour du dormant, ou avec un vieux coffre de volet roulant mal isolé au-dessus, perdra une bonne partie de son intérêt.
 
@@ -60,7 +62,17 @@ Enfin, les fenêtres ne sont qu'une partie des pertes de chaleur d'une maison. P
 
 On entend souvent que le triple vitrage isole mieux du bruit. Ce n'est pas automatique. Ce qui réduit le bruit, c'est surtout l'**asymétrie des verres** (des épaisseurs différentes) et le **verre feuilleté acoustique**, plus que le nombre de verres. Un double vitrage acoustique bien choisi fait souvent mieux qu'un triple vitrage standard. Nous détaillons ce point dans notre guide sur l'[isolation phonique des fenêtres](/blog/fenetre-isolation-phonique-lyon/).
 
-## Alors, lequel choisir ?
+## Triple vitrage : avantages et inconvénients
+
+| Avantages du triple vitrage | Inconvénients du triple vitrage |
+|---|---|
+| Meilleure isolation thermique (coefficient nettement plus bas, voir le tableau ci-dessus) | Moins d'apports solaires gratuits en hiver |
+| Paroi intérieure plus chaude : moins d'effet de paroi froide près de la fenêtre | Un peu moins de lumière |
+| Moins de risque de condensation côté intérieur | Vitrage environ moitié plus lourd : ferrures plus sollicitées, grands vantaux lourds |
+| Intéressant au nord et dans une maison déjà bien isolée | Plus épais : pas compatible avec tous les cadres ni toutes les gammes |
+| | Plus cher, pour un gain limité sur la facture totale si le reste de la maison isole mal |
+
+## Alors, double ou triple vitrage ?
 
 Le **double vitrage à isolation renforcée** reste le bon choix dans la plupart des cas, en particulier :
 
@@ -75,6 +87,17 @@ Le **triple vitrage** se justifie plutôt :
 - sur des fenêtres de taille raisonnable, avec un cadre prévu pour le recevoir.
 
 Rien n'oblige à mettre le même vitrage partout : on peut très bien choisir du triple au nord et du double au sud, sur une même maison.
+
+## Questions fréquentes
+
+**Double ou triple vitrage : lequel permet le plus d'économies d'énergie ?**
+Sur le seul critère de l'isolation, le triple vitrage. Mais sur une façade ensoleillée, il récupère moins de chaleur solaire en hiver, et les fenêtres ne pèsent qu'une partie des pertes d'une maison. Sur une maison peu isolée par ailleurs, l'écart sur la facture reste modeste.
+
+**Peut-on mettre du triple vitrage sur une baie vitrée ?**
+Oui, si la gamme le permet, mais le poids des vantaux augmente nettement. Sur une grande baie coulissante, c'est la manœuvre au quotidien et la tenue des roulettes qu'il faut vérifier. Sur une baie plein sud, le double vitrage reste souvent le meilleur compromis.
+
+**Le triple vitrage est-il obligatoire ?**
+Non. Aucune règle n'impose le triple vitrage pour remplacer des fenêtres. Ce sont les performances (Uw, Sw) qui comptent, notamment pour certaines aides.
 
 ## Ce que l'on regarde pendant la visite
 
