@@ -22,7 +22,7 @@ Une fenêtre peut laisser passer l'air à quatre endroits différents, et chacun
 
 Pour localiser la fuite, un jour de vent, passez le dos de la main lentement le long des joints, des angles et du cadre. Une autre méthode simple : fermer la fenêtre sur une feuille de papier à plusieurs endroits du pourtour. Si la feuille glisse sans résistance, l'ouvrant ne serre pas assez à cet endroit.
 
-## Cas 1 : l'ouvrant ne serre plus assez
+## Cas 1 : l'ouvrant ne serre plus assez (réglage d'une fenêtre PVC ou alu)
 
 Sur les fenêtres PVC ou aluminium récentes, la fermeture se fait grâce à des petites pièces le long de l'ouvrant (galets ou champignons) qui viennent se loger dans des gâches fixées sur le cadre. Beaucoup de ces galets sont **réglables** : en les tournant, on augmente ou on réduit la pression de l'ouvrant sur les joints. Le réglage se fait en général avec une clé six pans ou une pince.
 
@@ -33,6 +33,8 @@ Avec le temps, un ouvrant peut aussi s'affaisser légèrement sur ses paumelles.
 - un serrage réglé « été » au départ, jamais modifié depuis ;
 - une poignée qui se ferme sans aucune résistance, signe que l'ouvrant ne presse plus les joints ;
 - un ouvrant qui a été forcé ou décroché, et dont l'équerrage a bougé.
+
+**Porte-fenêtre PVC qui laisse passer l'air :** le principe est le même, mais l'ouvrant est plus haut et plus lourd. Il s'affaisse plus facilement, et l'air passe alors en haut côté serrure, ou en bas, au niveau du seuil. Vérifiez le serrage sur toute la hauteur, galet par galet, et pas seulement près de la poignée.
 
 > Bon à savoir : la notice du fabricant ou de la quincaillerie indique souvent comment régler les galets. Si la fenêtre est encore récente, renseignez-vous avant d'intervenir pour ne pas perdre le bénéfice d'une garantie.
 
@@ -75,7 +77,15 @@ Le réglage et les joints ont leurs limites. Le remplacement devient la solution
 - vous avez déjà réglé et changé les joints, et l'air passe toujours ;
 - le calfeutrement autour du cadre est à reprendre sur toute la hauteur.
 
-Une fenêtre neuve doit être étanche à l'air dès l'origine. Sur une fiche technique, regardez le **classement AEV** : le A correspond à la perméabilité à l'air, de 1 à 4. Plus le chiffre est élevé, meilleure est la performance, comme le rappelle l'ADEME.
+## Étanchéité à l'air d'une fenêtre : ce qu'il faut vérifier
+
+L'étanchéité à l'air d'une fenêtre se joue à deux endroits : **la menuiserie elle-même** (joints, serrage de l'ouvrant) et **sa jonction avec le mur** (le calfeutrement). Une excellente fenêtre mal calfeutrée laisse passer l'air autour d'elle, comme une vieille.
+
+- **Sur une fenêtre neuve**, regardez le **classement AEV** de la fiche technique : le A correspond à la perméabilité à l'air, de 1 à 4. Plus le chiffre est élevé, meilleure est la performance, comme le rappelle l'ADEME.
+- **Pour une fenêtre en place**, le test de la feuille décrit plus haut, fait tout autour de l'ouvrant, reste le moyen le plus simple de repérer un défaut de serrage.
+- **Autour du cadre**, passez la main le long de la jonction avec le mur, côté intérieur, un jour de vent.
+
+Les baies coulissantes sont un cas à part : leurs vantaux glissent sur des joints brosses, moins hermétiques que les joints d'un ouvrant à frappe. Un léger passage d'air au croisement des vantaux est fréquent, surtout sur les modèles anciens. Si vous changez une baie, la question du seuil compte aussi : voyez notre guide sur la [baie vitrée à seuil plat](/blog/baie-vitree-seuil-plat/).
 
 ## Une maison plus étanche doit rester ventilée
 
