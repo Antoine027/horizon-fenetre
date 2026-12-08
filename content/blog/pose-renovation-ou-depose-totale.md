@@ -1,13 +1,13 @@
 ---
 title: Pose en rénovation ou dépose totale : laquelle choisir ?
 h1: Changer ses fenêtres : pose en rénovation ou dépose totale ?
-description: Garder l'ancien dormant ou tout retirer ? Lumière, habillage, isolation, reprise des murs : les vraies différences entre les deux poses de fenêtre.
+description: Pose en rénovation sur l'ancien dormant ou dépose totale ? Lumière, habillage, isolation, reprise des murs : les vraies différences entre les deux poses.
 photo: pose
 rubrique: Fenêtres
 date: 2026-10-12
 motcle: pose en rénovation ou dépose totale
 resume: Deux façons de remplacer une fenêtre, deux résultats différents. Comment on choisit sur le chantier, et ce que ça change pour vous.
-sources: PROFEEL / Proreno – Règles de l'art en rénovation|https://www.proreno.fr/
+sources: PROFEEL / Proreno – Règles de l'art en rénovation|https://www.proreno.fr/ ; UDAP Auvergne-Rhône-Alpes – Fiche « Les menuiseries » (secteurs protégés, 2025)|https://www.culture.gouv.fr/Media/medias-creation-rapide/01_menuiseries_drac_ara_20250626.pdf
 ---
 Quand on remplace une fenêtre, il existe deux grandes méthodes. Elles n'ont ni le même prix, ni le même résultat, ni le même impact sur votre intérieur. On ne choisit jamais sur catalogue : la décision se prend devant la fenêtre, une fois l'ancien dormant examiné.
 
@@ -15,9 +15,9 @@ Quand on remplace une fenêtre, il existe deux grandes méthodes. Elles n'ont ni
 
 Une fenêtre se compose de deux parties : l'**ouvrant**, la partie qui s'ouvre, et le **dormant**, le cadre fixé dans la maçonnerie. Toute la question est de savoir si l'on garde ce cadre ou non.
 
-## La pose en rénovation
+## Qu'est-ce qu'une pose en rénovation ?
 
-On retire les ouvrants, on recoupe proprement l'ancien dormant et on vient poser la nouvelle fenêtre par-dessus, avec des habillages qui couvrent la jonction côté intérieur et côté extérieur.
+La pose en rénovation consiste à garder l'ancien dormant et à poser la nouvelle fenêtre dessus. Concrètement, on retire les ouvrants, on recoupe proprement l'ancien dormant et on fixe le nouveau cadre, avec des habillages qui couvrent la jonction côté intérieur et côté extérieur.
 
 **Les avantages :**
 
@@ -93,3 +93,17 @@ Dans les deux cas, la qualité de la pose fait la différence : calage, fixation
 Sur nos devis de fourniture, le type de pose prévu est indiqué ligne par ligne, car il détermine les cotes de fabrication et les accessoires (habillages, tapées, bavettes). La pose elle-même est réalisée par notre installateur partenaire, sur la base de ces mêmes cotes.
 
 Vous voulez savoir ce qui convient à vos fenêtres ? [Demandez une visite](/contact/) : on regarde chaque ouverture et on vous explique notre choix. Toutes nos [fenêtres sur mesure en PVC, aluminium et bois](/fenetres/) peuvent se poser dans les deux configurations.
+
+## Questions fréquentes sur la pose en rénovation
+
+**La pose en rénovation est-elle moins bien isolée ?**
+La fenêtre elle-même isole autant dans les deux cas : c'est le même produit. La différence se joue autour du cadre. En rénovation, l'ancien calfeutrement reste en place sous le nouveau ; s'il est fatigué, des fuites d'air peuvent persister. C'est pour cela qu'on vérifie l'état de l'ancien dormant et du joint avant de conseiller cette pose.
+
+**Combien de lumière perd-on avec une pose en rénovation ?**
+Cela dépend de l'épaisseur de l'ancien dormant et du profil choisi : on ne peut pas donner un chiffre valable pour toutes les fenêtres. La perte se voit surtout sur les petites fenêtres. En visite, on compare les deux poses sur vos cotes réelles pour que vous voyiez la différence avant de choisir.
+
+**Peut-on faire une pose en rénovation sur un vieux dormant bois ?**
+Oui, s'il est sain, droit et bien fixé. Un dormant bois qui sonne creux, qui s'effrite ou qui a bougé ne doit pas servir de support : dans ce cas, la dépose totale s'impose.
+
+**La pose en rénovation est-elle acceptée en secteur protégé ?**
+Le plus souvent, non. La fiche sur les menuiseries de l'UDAP d'Auvergne-Rhône-Alpes indique que la pose en rénovation est proscrite dans les secteurs suivis par l'architecte des Bâtiments de France : la fenêtre doit être posée en feuillure. Si votre maison est près d'un monument historique ou dans un quartier comme le Vieux Lyon, lisez notre guide sur les [fenêtres en secteur protégé à Lyon](/blog/fenetre-secteur-protege-abf-lyon/).
