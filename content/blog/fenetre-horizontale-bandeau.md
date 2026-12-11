@@ -1,7 +1,7 @@
 ---
 title: Fenêtre horizontale (en bandeau) : intérêt et règles
 h1: Fenêtre horizontale en bandeau : intérêt, contraintes et règles
-description: Fenêtre horizontale ou en bandeau : où la placer, quelle ouverture choisir (coulissant, soufflet, fixe) et les règles à vérifier avant de percer.
+description: Fenêtre en bandeau : où placer cette fenêtre horizontale (cuisine, chambre, salle de bains), quelle ouverture choisir et les règles à vérifier avant de percer.
 photo: fenNoire
 rubrique: Fenêtres
 date: 2026-10-23
