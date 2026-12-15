@@ -24,7 +24,7 @@ Il n'y a pas de réponse unique. Le bon choix dépend de **l'état du cadre en p
 
 ## La porte seule : quand l'huisserie est bonne
 
-L'huisserie, c'est le cadre fixé dans la cloison, sur lequel la porte est suspendue par ses paumelles (les charnières). Si elle est saine, droite et d'équerre, on peut **garder le cadre et ne remplacer que la porte**. C'est la solution la plus simple : pas de poussière, pas de reprise de peinture autour.
+L'huisserie (on dit aussi le bâti), c'est le cadre fixé dans la cloison, sur lequel la porte est suspendue par ses paumelles (les charnières). Si elle est saine, droite et d'équerre, on peut **garder le cadre et ne remplacer que la porte**. C'est la solution la plus simple : pas de poussière, pas de reprise de peinture autour.
 
 Elle a pourtant ses pièges :
 
@@ -73,7 +73,18 @@ Dans un logement ventilé, l'air neuf entre par les pièces de vie (séjour, cha
 
 C'est pourquoi on laisse un espace sous les portes intérieures (le détalonnage) ou qu'on prévoit une grille de transfert. Une porte neuve posée trop près du sol, ou un nouveau revêtement qui rehausse le sol sans qu'on recoupe la porte, freine la ventilation. Résultat : une salle de bains qui sèche mal et de la [condensation](/blog/condensation-fenetre-double-vitrage/) qui apparaît sur les fenêtres. C'est un détail à vérifier systématiquement, surtout avec une VMC.
 
-## Choisir l'âme de la porte selon la pièce
+## Quelle porte intérieure choisir pour chaque pièce ?
+
+Pour choisir les portes intérieures d'une maison, on part de l'usage de chaque pièce : bruit, intimité, lumière, humidité, place pour ouvrir.
+
+| Pièce | Ce qui compte | Ce qu'on conseille |
+|---|---|---|
+| Chambre, bureau | calme, intimité | porte battante à âme pleine |
+| Salle de bains, WC | intimité, odeurs, passage de l'air | porte battante à âme pleine, détalonnée pour la ventilation ; coulissante seulement si la place manque |
+| Couloir sombre, entrée | lumière | porte vitrée ou semi-vitrée |
+| Cuisine | odeurs, lumière | porte vitrée, ou coulissante si elle reste souvent ouverte |
+| Petite pièce, dégagement étroit | place pour ouvrir | porte coulissante en applique ou à galandage |
+| Placard, cellier | coût, légèreté | porte à âme alvéolaire |
 
 L'intérieur de la porte, qu'on appelle l'âme, change le poids, la rigidité et l'isolation phonique :
 
@@ -89,6 +100,17 @@ Côté finition, une porte prépeinte se peint sur place après la pose, une por
 - Cadre abîmé ou changement de style : **le bloc-porte**, en dépose complète ou à recouvrement.
 - Place qui manque : **la porte coulissante**, en applique si le mur est libre, à galandage si on refait la cloison.
 - Dans tous les cas : vérifier le sens d'ouverture, le sol fini et le passage de l'air sous la porte.
+
+## Questions fréquentes
+
+### Puis-je remplacer ma porte intérieure sans changer le bâti ?
+Oui, si le bâti (l'huisserie) est sain, droit et d'équerre : on commande alors une porte seule, aux cotes exactes de l'ancienne et avec des paumelles placées au même endroit. Si le cadre est voilé ou abîmé, mieux vaut passer au bloc-porte.
+
+### Comment choisir les portes intérieures de la maison ?
+Commencez par l'état des huisseries, qui décide entre porte seule et bloc-porte. Choisissez ensuite l'âme et le vitrage selon la pièce (voir le tableau ci-dessus), puis gardez le même modèle et la même finition dans les pièces qui se voient ensemble, pour un ensemble cohérent.
+
+### Une porte coulissante convient-elle pour des toilettes ?
+C'est possible quand la place manque, mais elle ferme moins hermétiquement qu'une porte battante : elle laisse passer davantage le son et les odeurs. À choisir en connaissance de cause.
 
 ## Faire chiffrer ses portes intérieures
 
