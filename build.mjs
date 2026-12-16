@@ -478,6 +478,7 @@ ${produitLie ? `<div class="boite"><h2>Le produit</h2><ul><li><a href="/${produi
   const fig = (k, c) => `<figure>${photo(k, { ratio: [3, 4], largeurs: [480, 640, 800], sizes: "(max-width: 760px) 80vw, 33vw" })}<figcaption>${c}</figcaption></figure>`;
   const body = `${bandeauSimple(items, "Remplacement d'un portillon aluminium à Rillieux-la-Pape", "Un portillon devenu dangereux, remplacé par un portillon aluminium sur mesure gris anthracite RAL 7016.", `<div class="actions" style="margin-top:1.5rem"><a class="btn btn-p" href="#devis">Demander un devis gratuit</a><a class="btn btn-s" href="tel:${TEL_LIEN}">${icoTel}${TEL}</a></div>`)}
 <div class="wrap"><article class="prose prose-seule" style="padding-top:2.5rem">
+<table><caption class="sr">Fiche du chantier</caption><tbody><tr><th scope="row">Lieu</th><td>Rillieux-la-Pape (69)</td></tr><tr><th scope="row">Ouvrage</th><td>Portillon aluminium sur mesure, lames horizontales pleines</td></tr><tr><th scope="row">Dimensions</th><td>2 m de haut × 98 cm de large</td></tr><tr><th scope="row">Couleur</th><td>Gris anthracite RAL 7016</td></tr><tr><th scope="row">Délai</th><td>Environ 2 mois : devis signé le 13 octobre 2026, pose le 15 décembre 2026</td></tr></tbody></table>
 <h2>Le problème : un portillon devenu dangereux</h2>
 <p>L'ancien portillon de nos clients menaçait de tomber. Il avait dû être condamné et l'accès au jardin n'était plus possible.</p>
 <h2>La solution : un portillon alu sur mesure</h2>
