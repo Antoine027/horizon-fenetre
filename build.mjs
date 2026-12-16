@@ -482,7 +482,7 @@ ${produitLie ? `<div class="boite"><h2>Le produit</h2><ul><li><a href="/${produi
 <p>L'ancien portillon de nos clients menaçait de tomber. Il avait dû être condamné et l'accès au jardin n'était plus possible.</p>
 <h2>La solution : un portillon alu sur mesure</h2>
 <h3>Le modèle : lames horizontales pleines, RAL 7016</h3>
-<p>Nous avons fourni un portillon aluminium fabriqué sur mesure, en gris anthracite RAL 7016, avec des lames horizontales pleines qui préservent l'intimité du jardin.</p>
+<p>Nous avons fourni un portillon aluminium fabriqué sur mesure, en gris anthracite RAL 7016, avec des lames horizontales pleines qui préservent l'intimité du jardin. Le modèle et la couleur ont été choisis en accord avec la copropriété.</p>
 <h3>Une pose adaptée aux piliers existants</h3>
 <p>Notre poseur partenaire l'a installé entre les piliers existants, avec un aplomb réglé au laser, une serrure à cylindre et une poignée neuves.</p>
 <h2>Avant / après en photos</h2>
