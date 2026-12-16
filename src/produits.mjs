@@ -368,6 +368,7 @@ contenu: `
 
 <h2>Le portillon assorti</h2>
 <p>Le portillon reprend exactement le modèle et la teinte du portail. Il peut intégrer une boîte aux lettres, une serrure à double béquille et un visiophone dans le poteau. Si le terrain le permet, un portail battant 2/3-1/3 peut aussi faire office de portillon.</p>
+<p>Exemple de réalisation : <a href="/realisations/portillon-aluminium-rillieux-la-pape/">le remplacement d'un portillon aluminium à Rillieux-la-Pape</a>, avec les photos avant et après.</p>
 
 <h2>Couleurs et laquage</h2>
 <p>24 teintes standard, dont 4 tons bois, et en option toutes les autres teintes d'architecture extérieure. La bicoloration est possible. Le laquage est fait en usine avec des peintures haute durabilité (Qualicoat classe 2), avec les labels QualiLaquage et QualiMarine. Un simple lavage à l'eau savonneuse suffit à l'entretien.</p>
