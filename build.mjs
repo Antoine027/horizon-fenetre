@@ -474,6 +474,7 @@ ${produitLie ? `<div class="boite"><h2>Le produit</h2><ul><li><a href="/${produi
 // ===== Réalisation : portillon aluminium à Rillieux-la-Pape (aperçu) =====
 {
   const url = "/realisations/portillon-aluminium-rillieux-la-pape/";
+  plan.push({ url, groupe: "Nos produits", titre: "Réalisation : portillon aluminium à Rillieux-la-Pape" });
   const items = [{ url: "/", t: "Accueil" }, { url: "/portail-aluminium-lyon/", t: "Portails" }, { url, t: "Portillon aluminium à Rillieux-la-Pape" }];
   const fig = (k, c) => `<figure>${photo(k, { ratio: [3, 4], largeurs: [480, 640, 800], sizes: "(max-width: 760px) 80vw, 33vw" })}<figcaption>${c}</figcaption></figure>`;
   const body = `${bandeauSimple(items, "Remplacement d'un portillon aluminium à Rillieux-la-Pape", "Un portillon devenu dangereux, remplacé par un portillon aluminium sur mesure gris anthracite RAL 7016.", `<div class="actions" style="margin-top:1.5rem"><a class="btn btn-p" href="#devis">Demander un devis gratuit</a><a class="btn btn-s" href="tel:${TEL_LIEN}">${icoTel}${TEL}</a></div>`)}
