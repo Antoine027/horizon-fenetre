@@ -38,9 +38,17 @@ export default async function handler(req, res) {
   const vers = process.env.CONTACT_TO || "contact@horizonfenetre.com";
   const de = process.env.CONTACT_FROM || "contact@horizonfenetre.com";
 
+  // Page d'où la demande a été envoyée (en-tête Referer, envoyé par le navigateur pour une page du même site).
+  // Rien ne change côté visiteur : l'information n'apparaît que dans l'e-mail reçu.
+  let page = "";
+  try {
+    const u = new URL(String(req.headers.referer || ""));
+    if (/(^|\.)horizonfenetre\.com$/.test(u.hostname)) page = propre(decodeURIComponent(u.pathname), 200);
+  } catch {}
+
   const lignes = [
     ["Nom", d.nom], ["Téléphone", d.telephone], ...(d.email ? [["E-mail", d.email]] : []), ["Produit", d.produit],
-    ["Formulaire", d.origine], ["Message", d.message || "(aucun)"],
+    ["Formulaire", d.origine], ...(page ? [["Page", page]] : []), ["Message", d.message || "(aucun)"],
   ];
   const texte = lignes.map(([k, v]) => `${k} : ${v}`).join("\n");
   const htmlContent = `<table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px;border-collapse:collapse">${lignes.map(([k, v]) => `<tr><th align="left" style="background:#e9f6fb;color:#33454d">${html(k)}</th><td>${html(v).replace(/\n/g, "<br>")}</td></tr>`).join("")}</table>`;
