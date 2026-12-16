@@ -39,6 +39,9 @@ export const PHOTOS = {
   vCloture:    ["photo-1711165727641-e66ddea755b0", 8095, 5399, "Clôture aluminium à lames verticales sur ciel bleu", "DL314 Lin"],
   vMoustiq:    ["photo-1758998243249-4cc82f0df9e8", 3552, 4736, "Fenêtre à cadre noir équipée d'une moustiquaire", "MBOR MC"],
   // Illustrations propres à Horizon Fenêtre, servies depuis le site (public/assets/img/produits/).
+  rAvant:      ["local:portillon-rillieux-avant", 1449, 1932, "Ancien portillon anthracite condamné entre deux piliers enduits, avant remplacement, à Rillieux-la-Pape", null],
+  rPose:       ["local:portillon-rillieux-pose", 1449, 1932, "Poseur réglant le nouveau portillon aluminium au laser entre les piliers existants", null],
+  rApres:      ["local:portillon-rillieux-apres", 1449, 1932, "Nouveau portillon aluminium RAL 7016 à lames horizontales pleines, posé à Rillieux-la-Pape", null],
   pFenetre:    ["local:fenetre-anthracite", 1672, 941, "Fenêtre aluminium anthracite deux vantaux dans une façade enduite claire", null],
   pBaie:       ["local:baie-coulissante-v2", 1672, 941, "Baie vitrée coulissante aluminium anthracite ouvrant sur une terrasse en pierre claire", null],
   pVolet:      ["local:volet-roulant-baie", 1672, 941, "Volet roulant anthracite à moitié baissé devant une baie vitrée", null],

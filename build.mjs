@@ -471,6 +471,31 @@ ${produitLie ? `<div class="boite"><h2>Le produit</h2><ul><li><a href="/${produi
 }
 
 // ===== Partenaires =====
+// ===== Réalisation : portillon aluminium à Rillieux-la-Pape (aperçu) =====
+{
+  const url = "/realisations/portillon-aluminium-rillieux-la-pape/";
+  const items = [{ url: "/", t: "Accueil" }, { url: "/portail-aluminium-lyon/", t: "Portails" }, { url, t: "Portillon aluminium à Rillieux-la-Pape" }];
+  const fig = (k, c) => `<figure>${photo(k, { ratio: [3, 4], largeurs: [480, 640, 800], sizes: "(max-width: 760px) 80vw, 33vw" })}<figcaption>${c}</figcaption></figure>`;
+  const body = `${bandeauSimple(items, "Remplacement d'un portillon aluminium à Rillieux-la-Pape", "Un portillon devenu dangereux, remplacé par un portillon aluminium sur mesure gris anthracite RAL 7016.", `<div class="actions" style="margin-top:1.5rem"><a class="btn btn-p" href="#devis">Demander un devis gratuit</a><a class="btn btn-s" href="tel:${TEL_LIEN}">${icoTel}${TEL}</a></div>`)}
+<div class="wrap"><article class="prose prose-seule" style="padding-top:2.5rem">
+<h2>Le problème : un portillon devenu dangereux</h2>
+<p>L'ancien portillon de nos clients menaçait de tomber. Il avait dû être condamné et l'accès au jardin n'était plus possible.</p>
+<h2>La solution : un portillon alu sur mesure</h2>
+<h3>Le modèle : lames horizontales pleines, RAL 7016</h3>
+<p>Nous avons fourni un portillon aluminium fabriqué sur mesure, en gris anthracite RAL 7016, avec des lames horizontales pleines qui préservent l'intimité du jardin.</p>
+<h3>Une pose adaptée aux piliers existants</h3>
+<p>Notre poseur partenaire l'a installé entre les piliers existants, avec un aplomb réglé au laser, une serrure à cylindre et une poignée neuves.</p>
+<h2>Avant / après en photos</h2>
+</article><div class="galerie portrait">${fig("rAvant", "Avant : l'ancien portillon, condamné.")}${fig("rPose", "Pendant : réglage de l'aplomb au laser.")}${fig("rApres", "Après : le portillon alu RAL 7016 posé.")}</div>
+<article class="prose prose-seule">
+<h2>Garanties</h2>
+<ul><li>Garantie fabricant 30 ans sur le laquage et la fabrication</li><li>Pose réalisée par notre poseur partenaire, professionnel assuré</li></ul>
+<h2>Un projet de portail ou de portillon près de Rillieux-la-Pape ?</h2>
+<p>Votre portail ou portillon est abîmé, difficile à fermer ou dangereux ? Découvrez nos <a href="/portail-aluminium-lyon/">portails aluminium sur mesure</a> et nos <a href="/cloture-aluminium-lyon/">clôtures aluminium</a>, ou demandez votre devis gratuit. Nous intervenons à Rillieux-la-Pape, Lyon, dans l'Ain et le Val de Saône.</p>
+</article></div>${blocDevis("realisation-portillon", "portail-aluminium-lyon", "Demandez votre devis : portail ou portillon")}`;
+  ecrire(url, page({ url, une: "rApres", title: "Remplacement de portillon aluminium à Rillieux-la-Pape | Horizon Fenêtre", description: "Portillon dangereux remplacé par un portillon alu sur mesure RAL 7016 à Rillieux-la-Pape. Photos avant/après, garantie fabricant 30 ans. Devis gratuit.", body, schemas: [filLd(items)] }));
+}
+
 {
   const url = "/partenaires/"; const items = [{ url: "/", t: "Accueil" }, { url, t: "Partenaires" }];
   const body = `${bandeauSimple(items, "Nos partenaires", "Les entreprises avec qui nous travaillons pour aller au bout de votre projet, de la fenêtre à la terrasse.")}
