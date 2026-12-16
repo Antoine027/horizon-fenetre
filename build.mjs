@@ -490,6 +490,8 @@ ${produitLie ? `<div class="boite"><h2>Le produit</h2><ul><li><a href="/${produi
 <h2>Avant / après en photos</h2>
 </article><div class="galerie portrait">${fig("rAvant", "Avant : l'ancien portillon, condamné.")}${fig("rPose", "Pendant : réglage de l'aplomb au laser.")}${fig("rApres", "Après : le portillon alu RAL 7016 posé.")}</div>
 <article class="prose prose-seule">
+<h2>Ce qu'en pense notre cliente</h2>
+<blockquote><p><span aria-label="Note : 5 sur 5" style="color:#e0a800;letter-spacing:2px">★★★★★</span></p><p>« Tout est parfait de la premiere visite,le suivi, a la pause .merci a Antoine et Etienne »</p><p><strong>Christine L.</strong>, avis Google, décembre 2026</p></blockquote>
 <h2>Garanties</h2>
 <ul><li>Garantie fabricant 30 ans sur le laquage et la fabrication</li><li>Pose réalisée par notre poseur partenaire, professionnel assuré</li></ul>
 <h2>Un projet de portail ou de portillon près de Rillieux-la-Pape ?</h2>
