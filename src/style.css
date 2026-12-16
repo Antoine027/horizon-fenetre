@@ -993,3 +993,15 @@ a.co:hover{filter:brightness(1.05)}
 .prose.prose-seule{max-width:none;margin:0}
 .prose-seule p,.prose-seule li,.prose-seule h2,.prose-seule h3,.prose-seule .lead{max-width:none}
 .contact-hero{padding-top:calc(80px + 1.5rem)}
+
+.rea-mobile{display:none}
+@media (max-width:700px){.rea-mobile{display:block}.rea-bureau{display:none}.rea-mobile .p-img{object-position:center 40%}}
+.avis-carte{margin:0 0 2rem;max-width:24rem;background:#fff;border-radius:20px;padding:1.2rem 1.3rem 1.3rem;box-shadow:0 12px 34px -16px rgba(51,69,77,.35);border:1px solid var(--ciel-2)}
+.avis-tete{display:flex;align-items:center;gap:.75rem}
+.avis-av{flex:none;width:44px;height:44px;border-radius:50%;background:#1a5fa8;color:#fff;display:grid;place-items:center;font-weight:650;font-size:1.25rem}
+.avis-qui{display:flex;flex-direction:column;line-height:1.25;flex:1}
+.avis-qui b{font-weight:650;color:var(--encre)}
+.avis-qui small{font-size:.88rem;color:var(--texte-2)}
+.avis-g{align-self:flex-start;flex:none}
+.avis-note{display:flex;align-items:center;gap:.35rem;margin:.7rem 0 .5rem;color:#f5b400;font-size:1.05rem;letter-spacing:2px}
+.avis-carte blockquote{margin:0;padding:0;border:0;background:none;border-radius:0;font-size:1.02rem;line-height:1.6;color:var(--encre)}
