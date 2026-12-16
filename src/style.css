@@ -994,7 +994,7 @@ a.co:hover{filter:brightness(1.05)}
 .prose-seule p,.prose-seule li,.prose-seule h2,.prose-seule h3,.prose-seule .lead{max-width:none}
 .contact-hero{padding-top:calc(80px + 1.5rem)}
 
-@media (min-width:701px){.rea-hero .p-img{left:auto;width:min(44%,640px);object-position:center 45%}.rea-hero::before{background:linear-gradient(90deg,var(--ardoise-f) 0%,var(--ardoise-f) 52%,rgba(51,69,77,0) 62%)}.rea-hero .p-txt h1,.rea-hero .p-chapo{max-width:min(36rem,52vw)}.rea-hero .p-trio{max-width:calc(100vw - min(44vw,640px) - 200px);grid-template-columns:1fr}}
+@media (min-width:701px){.rea-hero .p-img{left:auto;width:min(48%,720px);object-position:center 45%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 14%,rgba(0,0,0,.8) 28%,#000 42%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 14%,rgba(0,0,0,.8) 28%,#000 42%)}.rea-hero::before{background:none}.rea-hero .p-txt h1,.rea-hero .p-chapo{max-width:min(36rem,52vw)}.rea-hero .p-trio{max-width:calc(100vw - min(44vw,640px) - 200px);grid-template-columns:1fr}}
 @media (max-width:700px){.rea-hero .p-img{object-position:center 40%}}
 .avis-titre{text-align:center}
 .avis-carte{margin:0 auto 2.4rem;max-width:30rem;background:#fff;border-radius:20px;padding:1.5rem 1.6rem 1.6rem;box-shadow:0 12px 34px -16px rgba(51,69,77,.35);border:1px solid var(--ciel-2)}
