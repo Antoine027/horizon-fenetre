@@ -1,7 +1,7 @@
 ---
-title: Remplacer ses volets battants : roulants ou battants neufs ?
+title: Changer ses volets battants : roulants ou battants neufs ?
 h1: Remplacer ses volets battants : volets roulants ou volets battants neufs ?
-description: Vos volets battants sont usés ? Volet roulant ou battant neuf : usage, lumière, façade, gonds, isolation, sécurité et prix comparés par un menuisier.
+description: Changer ses volets battants usés ? Volet roulant ou volet battant neuf : lumière, gonds, isolation, sécurité et prix comparés, avec les points à vérifier.
 photo: pBattants
 rubrique: Volets
 date: 2026-10-19
@@ -58,7 +58,7 @@ On remplace les volets à l'identique, ou dans un matériau plus moderne, en gar
 - sans motorisation, il faut toujours ouvrir la fenêtre pour manœuvrer les volets ;
 - le **prix est plus élevé** que celui d'un volet roulant.
 
-## Le comparatif
+## Volet roulant ou volet battant : le comparatif
 
 | Critère | Volet roulant | Volets battants neufs |
 |---|---|---|
